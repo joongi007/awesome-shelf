@@ -3349,6 +3349,19 @@
             "rust",
             "migration"
           ]
+        },
+        {
+          "name": "EL4CTEO/fast-anything",
+          "url": "https://github.com/EL4CTEO/fast-anything",
+          "desc": "앱을 프로파일링해 병목 함수만 Rust로 이식하도록 돕는 코딩 에이전트용 CLI·MCP·스킬. 실제 호출 기록으로 결과를 비교하고 앱 전체 벤치마크와 Rust 구현 활성화·비활성화 지원. Python·JS/TS 등 여러 언어를 지원하며, 일반 데이터를 입출력하는 결정적 최상위 함수가 주 대상. 이식에는 Rust 개발 환경과 코딩 에이전트 필요. MIT",
+          "tags": [
+            "agent",
+            "skill",
+            "mcp",
+            "cli",
+            "rust",
+            "performance"
+          ]
         }
       ]
     },
