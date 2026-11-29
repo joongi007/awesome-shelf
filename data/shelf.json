@@ -3337,6 +3337,18 @@
             "automation",
             "python"
           ]
+        },
+        {
+          "name": "erkamyaman/rust-anything",
+          "url": "https://github.com/erkamyaman/rust-anything",
+          "desc": "코딩 에이전트와 함께 기존 앱을 단계적으로 Rust로 이식하는 CLI·스킬. Python·JS/TS 등 원본 코드의 실행 결과를 기록하고 이식본과 재생 비교하며, CLI·HTTP 서버의 점진적 전환과 품질 검사 지원. Claude Code·Codex 등과 연동. 검증은 기록된 사례를 기준으로 하며 원본 런타임·Rust 개발 환경 필요. MIT 또는 Apache-2.0 선택",
+          "tags": [
+            "agent",
+            "skill",
+            "cli",
+            "rust",
+            "migration"
+          ]
         }
       ]
     },
