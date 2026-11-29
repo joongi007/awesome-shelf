@@ -2,7 +2,7 @@
 
 > 나중에 꼭 다시 보고 싶은 유용한 개발 리소스, 트렌디한 리포지토리, 멋진 서비스 등을 모아둔 개인 컬렉션입니다.
 
-**🌐 [웹에서 보기](https://joongi007.github.io/awesome-shelf/)** &nbsp;·&nbsp; 📂 **426**개 항목 &nbsp;·&nbsp; 🗂️ **10**개 섹션
+**🌐 [웹에서 보기](https://joongi007.github.io/awesome-shelf/)** &nbsp;·&nbsp; 📂 **430**개 항목 &nbsp;·&nbsp; 🗂️ **10**개 섹션
 
 <sub>⚙️ 이 파일은 `data/shelf.json`에서 자동 생성됩니다 — 수정은 `data/shelf.json`을 고친 뒤 `py build.py` · 자세한 방법은 [편집 가이드](GUIDE.md)</sub>
 
@@ -15,7 +15,7 @@
 | [🤖 AI 서비스](#-ai-서비스) | 64 |
 | [🧠 AI 모델](#-ai-모델) | 89 |
 | [🛠️ AI 도구·개발](#️-ai-도구개발) | 44 |
-| [🤖 에이전트·스킬](#-에이전트스킬) | 48 |
+| [🤖 에이전트·스킬](#-에이전트스킬) | 52 |
 | [✏️ 프롬프트](#️-프롬프트) | 11 |
 | [🚨 보안](#-보안) | 16 |
 | [📖 기사·자료](#-기사자료) | 35 |
@@ -421,6 +421,10 @@ _AI 에이전트, 에이전트 프레임워크·연동 프로토콜·MCP와 작�
 - **[GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src)** — 코딩 에이전트에 최신 웹 플랫폼 기능·브라우저 호환성·성능·접근성 지침을 제공하는 Modern Web Guidance의 소스 저장소. 스킬·CLI로 관련 가이드 검색·조회와 레거시 패턴 탐지를 지원하며, 콘텐츠 작성·평가 도구 포함. Chrome·Edge·Firefox·MDN 팀과 커뮤니티 공동 관리, Apache-2.0 라이선스
 - **[tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills)** — 개인 투자자의 시장 분석·종목 선별·포트폴리오 점검·위험 관리·매매 일지와 전략 검토를 돕는 Claude용 스킬·워크플로 모음. 공개 CSV·로컬 파일 기반 입문 경로와 FMP·FINVIZ·Alpaca 연동 제공(일부 기능은 별도 API·구독 필요). 자동매매·매매 신호 서비스가 아닌 의사결정 과정 정리용, MIT 라이선스
 - **[google-research/paper-orchestra](https://github.com/google-research/paper-orchestra)** — 연구 아이디어·실험 로그를 LaTeX 논문 원고로 정리하는 Google Research의 다중 에이전트 프레임워크. 개요·문헌 검색·섹션 작성·내용 개선·그래프 생성을 분담하며 학회별 템플릿과 Streamlit 데모 제공. Python 3.11·선택한 LLM 제공자의 API 인증 필요, 논문 생성용 데이터셋은 저장소에 미포함. Apache-2.0, Google 공식 지원 제품은 아님
+- **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** — 기존 소프트웨어를 AI 에이전트가 명령줄로 제어하도록 CLI를 생성·검증하는 프레임워크. Blender·GIMP·LibreOffice 등용 CLI, JSON 출력·REPL과 CLI-Hub의 탐색·설치 기능 제공. Claude Code·Codex 등 코딩 에이전트용 플러그인·스킬 지원. 생성에는 Python 3.10+·대상 소프트웨어 또는 소스·지원 에이전트가 필요하며 CLI별 원본 앱 설치 조건이 다름. Apache-2.0
+- **[erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)** — 코딩 에이전트와 함께 기존 앱을 단계적으로 Rust로 이식하는 CLI·스킬. Python·JS/TS 등 원본 코드의 실행 결과를 기록하고 이식본과 재생 비교하며, CLI·HTTP 서버의 점진적 전환과 품질 검사 지원. Claude Code·Codex 등과 연동. 검증은 기록된 사례를 기준으로 하며 원본 런타임·Rust 개발 환경 필요. MIT 또는 Apache-2.0 선택
+- **[EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)** — 앱을 프로파일링해 병목 함수만 Rust로 이식하도록 돕는 코딩 에이전트용 CLI·MCP·스킬. 실제 호출 기록으로 결과를 비교하고 앱 전체 벤치마크와 Rust 구현 활성화·비활성화 지원. Python·JS/TS 등 여러 언어를 지원하며, 일반 데이터를 입출력하는 결정적 최상위 함수가 주 대상. 이식에는 Rust 개발 환경과 코딩 에이전트 필요. MIT
+- **[kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)** — 코딩 에이전트가 로컬 FFmpeg로 영상·오디오를 편집하도록 돕는 스킬·MCP 서버. 자르기·합치기·무음 제거·자막·화면 비율 변환·음량 정규화·플랫폼별 내보내기와 결과 검증 지원. Claude Code·Cursor·Codex 등과 연동하며 편집 도구 자체는 클라우드 API 없이 실행. Python 3.10+·FFmpeg/ffprobe 필요, 자동 전사는 별도 로컬 음성 인식 엔진 필요. MIT
 
 <sub>[⬆ 목차로](#-목차)</sub>
 
