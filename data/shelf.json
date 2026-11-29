@@ -3362,6 +3362,20 @@
             "rust",
             "performance"
           ]
+        },
+        {
+          "name": "kajisho5/ffmpeg-skill",
+          "url": "https://github.com/kajisho5/ffmpeg-skill",
+          "desc": "코딩 에이전트가 로컬 FFmpeg로 영상·오디오를 편집하도록 돕는 스킬·MCP 서버. 자르기·합치기·무음 제거·자막·화면 비율 변환·음량 정규화·플랫폼별 내보내기와 결과 검증 지원. Claude Code·Cursor·Codex 등과 연동하며 편집 도구 자체는 클라우드 API 없이 실행. Python 3.10+·FFmpeg/ffprobe 필요, 자동 전사는 별도 로컬 음성 인식 엔진 필요. MIT",
+          "tags": [
+            "agent",
+            "skill",
+            "mcp",
+            "video",
+            "audio",
+            "ffmpeg",
+            "python"
+          ]
         }
       ]
     },
