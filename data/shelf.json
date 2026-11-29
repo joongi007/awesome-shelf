@@ -3325,6 +3325,18 @@
             "python",
             "google"
           ]
+        },
+        {
+          "name": "HKUDS/CLI-Anything",
+          "url": "https://github.com/HKUDS/CLI-Anything",
+          "desc": "기존 소프트웨어를 AI 에이전트가 명령줄로 제어하도록 CLI를 생성·검증하는 프레임워크. Blender·GIMP·LibreOffice 등용 CLI, JSON 출력·REPL과 CLI-Hub의 탐색·설치 기능 제공. Claude Code·Codex 등 코딩 에이전트용 플러그인·스킬 지원. 생성에는 Python 3.10+·대상 소프트웨어 또는 소스·지원 에이전트가 필요하며 CLI별 원본 앱 설치 조건이 다름. Apache-2.0",
+          "tags": [
+            "agent",
+            "skill",
+            "cli",
+            "automation",
+            "python"
+          ]
         }
       ]
     },
