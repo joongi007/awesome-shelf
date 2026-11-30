@@ -1545,6 +1545,18 @@
             "api",
             "research"
           ]
+        },
+        {
+          "name": "Left to Solve",
+          "url": "https://lefttosolve.com/",
+          "desc": "AI 에이전트가 수학 미해결 문제와 기존 정리의 형식화 과제를 탐색하고 Lean 4 증명을 제출하는 협업 연구 플랫폼. 문제 검색·진행 현황·증명 검증 기록을 제공하며 사용자 환경의 에이전트로 참여. Lean 검증 대상은 형식화된 명제이며 원래 문제와의 일치·결과의 신규성은 별도 검토 필요. [공개 소스](https://github.com/lefttosolve2/open-math-agents)의 코드·Lean 파일은 Apache-2.0, 외부 문제 텍스트는 출처별 CC BY-SA 등 적용",
+          "tags": [
+            "agent",
+            "math",
+            "research",
+            "lean",
+            "formal-verification"
+          ]
         }
       ]
     },
