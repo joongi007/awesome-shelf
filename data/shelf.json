@@ -1557,6 +1557,17 @@
             "lean",
             "formal-verification"
           ]
+        },
+        {
+          "name": "Sand.ai — MAGI-2",
+          "url": "https://sand.ai/",
+          "desc": "MAGI-2 기반 영상·오디오 생성 서비스. 최대 30초·1080p·25fps 출력, 이미지·영상·오디오 참조 입력, 타임라인 제어와 영상 편집 지원. 공식 API 플랫폼과 파트너 VidMuse에서 이용. 480B MAGI-2는 오픈소스 공개 예정으로 안내되며 현재 공개 가중치 확인 불가. 별도 114B [MAGI-2 Preview](https://github.com/SandAI-org/MAGI-2-preview)는 추론 코드·가중치 공개 버전으로 최신 모델과 구분 필요",
+          "tags": [
+            "video-gen",
+            "video",
+            "audio",
+            "api"
+          ]
         }
       ]
     },
