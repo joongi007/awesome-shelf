@@ -2,7 +2,7 @@
 
 > 나중에 꼭 다시 보고 싶은 유용한 개발 리소스, 트렌디한 리포지토리, 멋진 서비스 등을 모아둔 개인 컬렉션입니다.
 
-**🌐 [웹에서 보기](https://joongi007.github.io/awesome-shelf/)** &nbsp;·&nbsp; 📂 **430**개 항목 &nbsp;·&nbsp; 🗂️ **10**개 섹션
+**🌐 [웹에서 보기](https://joongi007.github.io/awesome-shelf/)** &nbsp;·&nbsp; 📂 **432**개 항목 &nbsp;·&nbsp; 🗂️ **10**개 섹션
 
 <sub>⚙️ 이 파일은 `data/shelf.json`에서 자동 생성됩니다 — 수정은 `data/shelf.json`을 고친 뒤 `py build.py` · 자세한 방법은 [편집 가이드](GUIDE.md)</sub>
 
@@ -12,7 +12,7 @@
 | :--- | ---: |
 | [📦 Awesome 리스트](#-awesome-리스트) | 26 |
 | [🛠️ 오픈소스 도구](#️-오픈소스-도구) | 87 |
-| [🤖 AI 서비스](#-ai-서비스) | 64 |
+| [🤖 AI 서비스](#-ai-서비스) | 66 |
 | [🧠 AI 모델](#-ai-모델) | 89 |
 | [🛠️ AI 도구·개발](#️-ai-도구개발) | 44 |
 | [🤖 에이전트·스킬](#-에이전트스킬) | 52 |
@@ -219,6 +219,8 @@ _웹에서 바로 이용하는 AI 서비스와 호스팅 플랫폼_
 - **[Google Playground](https://labs.google/playground)** — 텍스트 프롬프트와 채팅으로 코딩 없이 맞춤 게임을 만들고 플레이·공유하는 Google Labs의 실험적 AI 게임 제작 플랫폼. 퀴즈·타워 디펜스·레이싱 등 장르 선택 또는 처음부터 제작, 다른 사용자의 게임 탐색 지원
 - **[ACE Music](https://acemusic.ai/)** — 텍스트 설명·가사로 노래를 생성하는 ACE Music v1 기반 웹 음악 제작 서비스. MIDI 변환·보컬 및 악기별 음원 분리 도구 제공. v1 가중치는 미공개이며 별도 v1 Flash는 공개 예정. v1 생성곡의 다운로드·상업 이용은 요금제 조건 적용
 - **[AlphaGenome 2](https://deepmind.google/science/alphagenome/)** — DNA 서열과 조직·세포 유형·상태를 조건으로 유전자 조절 및 변이 영향을 예측하는 Google DeepMind의 연구용 API 서비스. 사용자 단일세포 RNA-seq 데이터로 새로운 조건을 분석. 비상업 연구용 API·상업 연구용 Google Cloud 비공개 프리뷰 제공, 2세대 공개 가중치 미확인. 임상·진단용 아님
+- **[Left to Solve](https://lefttosolve.com/)** — AI 에이전트가 수학 미해결 문제와 기존 정리의 형식화 과제를 탐색하고 Lean 4 증명을 제출하는 협업 연구 플랫폼. 문제 검색·진행 현황·증명 검증 기록을 제공하며 사용자 환경의 에이전트로 참여. Lean 검증 대상은 형식화된 명제이며 원래 문제와의 일치·결과의 신규성은 별도 검토 필요. [공개 소스](https://github.com/lefttosolve2/open-math-agents)의 코드·Lean 파일은 Apache-2.0, 외부 문제 텍스트는 출처별 CC BY-SA 등 적용
+- **[Sand.ai — MAGI-2](https://sand.ai/)** — MAGI-2 기반 영상·오디오 생성 서비스. 최대 30초·1080p·25fps 출력, 이미지·영상·오디오 참조 입력, 타임라인 제어와 영상 편집 지원. 공식 API 플랫폼과 파트너 VidMuse에서 이용. 480B MAGI-2는 오픈소스 공개 예정으로 안내되며 현재 공개 가중치 확인 불가. 별도 114B [MAGI-2 Preview](https://github.com/SandAI-org/MAGI-2-preview)는 추론 코드·가중치 공개 버전으로 최신 모델과 구분 필요
 
 <sub>[⬆ 목차로](#-목차)</sub>
 
