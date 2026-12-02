@@ -3413,6 +3413,18 @@
             "debugging",
             "performance"
           ]
+        },
+        {
+          "name": "obsidianmd/obsidian-skills",
+          "url": "https://github.com/obsidianmd/obsidian-skills",
+          "desc": "Obsidian 공식 에이전트 스킬 모음. Obsidian Markdown·Bases·JSON Canvas 작성과 편집, CLI를 통한 보관함 관리, Defuddle을 통한 웹페이지 본문 추출을 지원. Claude Code·Codex·Cursor 등에서 사용 가능하며 CLI 작업에는 Obsidian CLI 필요. MIT",
+          "tags": [
+            "agent",
+            "skill",
+            "obsidian",
+            "note-taking",
+            "markdown"
+          ]
         }
       ]
     },
