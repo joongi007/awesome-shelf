@@ -2,7 +2,7 @@
 
 > 나중에 꼭 다시 보고 싶은 유용한 개발 리소스, 트렌디한 리포지토리, 멋진 서비스 등을 모아둔 개인 컬렉션입니다.
 
-**🌐 [웹에서 보기](https://joongi007.github.io/awesome-shelf/)** &nbsp;·&nbsp; 📂 **432**개 항목 &nbsp;·&nbsp; 🗂️ **10**개 섹션
+**🌐 [웹에서 보기](https://joongi007.github.io/awesome-shelf/)** &nbsp;·&nbsp; 📂 **435**개 항목 &nbsp;·&nbsp; 🗂️ **10**개 섹션
 
 <sub>⚙️ 이 파일은 `data/shelf.json`에서 자동 생성됩니다 — 수정은 `data/shelf.json`을 고친 뒤 `py build.py` · 자세한 방법은 [편집 가이드](GUIDE.md)</sub>
 
@@ -14,8 +14,8 @@
 | [🛠️ 오픈소스 도구](#️-오픈소스-도구) | 87 |
 | [🤖 AI 서비스](#-ai-서비스) | 66 |
 | [🧠 AI 모델](#-ai-모델) | 89 |
-| [🛠️ AI 도구·개발](#️-ai-도구개발) | 44 |
-| [🤖 에이전트·스킬](#-에이전트스킬) | 52 |
+| [🛠️ AI 도구·개발](#️-ai-도구개발) | 45 |
+| [🤖 에이전트·스킬](#-에이전트스킬) | 54 |
 | [✏️ 프롬프트](#️-프롬프트) | 11 |
 | [🚨 보안](#-보안) | 16 |
 | [📖 기사·자료](#-기사자료) | 35 |
@@ -368,6 +368,7 @@ _AI 앱, 모델 실행·학습·평가 도구, SDK·라이브러리와 데이터
 - **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** — HeyGen의 HTML·CSS·미디어·애니메이션을 MP4 영상으로 렌더링하는 오픈소스 프레임워크. 로컬 CLI와 Studio 앱을 제공하며, AI 코딩 에이전트용 스킬로 영상 기획·HTML 작성·미리보기·렌더링을 연계. Apache-2.0 라이선스
 - **[shinyobjectz/raea](https://github.com/shinyobjectz/raea)** — React·TypeScript로 작성한 영상·모션 그래픽·3D·게임을 로컬 GPU에서 실행·렌더링하는 Rust·Bevy 기반 엔진. AI 에이전트 스킬과 프레임 캡처·품질 검사 제공. macOS·Linux·Windows 지원, Canary 단계. FSL-1.1-ALv2 소스 공개(경쟁 상용 제품·서비스 제한, 각 버전 공개 2년 후 Apache-2.0 적용 가능)
 - **[JohnYao93/flash-aloha](https://github.com/JohnYao93/flash-aloha)** — ARX L5·Trossen_L5 로봇팔의 단일팔·양팔 조작을 위한 데이터 수집·모방학습·배포 도구. 손으로 로봇팔을 움직여 시연을 기록하고 ACT·Flow 정책 학습, 로컬·원격 추론 및 OpenPI 서버 연동 지원. 실제 운용에는 로봇팔·카메라와 장비별 보정 필요. 코드 MIT, 데이터셋·학습 체크포인트는 저장소에 미포함
+- **[openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino)** — Intel의 AI 모델 추론 최적화·배포 툴킷. PyTorch·TensorFlow·ONNX 등에서 가져온 모델을 변환하고 x86·Arm CPU, Intel 내장·외장 GPU와 NPU에서 실행. 컴퓨터 비전·음성 인식·생성 AI 모델 배포에 활용. Apache-2.0
 
 <sub>[⬆ 목차로](#-목차)</sub>
 
@@ -427,6 +428,8 @@ _AI 에이전트, 에이전트 프레임워크·연동 프로토콜·MCP와 작�
 - **[erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)** — 코딩 에이전트와 함께 기존 앱을 단계적으로 Rust로 이식하는 CLI·스킬. Python·JS/TS 등 원본 코드의 실행 결과를 기록하고 이식본과 재생 비교하며, CLI·HTTP 서버의 점진적 전환과 품질 검사 지원. Claude Code·Codex 등과 연동. 검증은 기록된 사례를 기준으로 하며 원본 런타임·Rust 개발 환경 필요. MIT 또는 Apache-2.0 선택
 - **[EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)** — 앱을 프로파일링해 병목 함수만 Rust로 이식하도록 돕는 코딩 에이전트용 CLI·MCP·스킬. 실제 호출 기록으로 결과를 비교하고 앱 전체 벤치마크와 Rust 구현 활성화·비활성화 지원. Python·JS/TS 등 여러 언어를 지원하며, 일반 데이터를 입출력하는 결정적 최상위 함수가 주 대상. 이식에는 Rust 개발 환경과 코딩 에이전트 필요. MIT
 - **[kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)** — 코딩 에이전트가 로컬 FFmpeg로 영상·오디오를 편집하도록 돕는 스킬·MCP 서버. 자르기·합치기·무음 제거·자막·화면 비율 변환·음량 정규화·플랫폼별 내보내기와 결과 검증 지원. Claude Code·Cursor·Codex 등과 연동하며 편집 도구 자체는 클라우드 API 없이 실행. Python 3.10+·FFmpeg/ffprobe 필요, 자동 전사는 별도 로컬 음성 인식 엔진 필요. MIT
+- **[ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)** — 코딩 에이전트가 실행 중인 Chrome을 제어하고 검사하는 공식 MCP 서버·CLI. 네트워크 요청과 콘솔 로그 확인, 스크린샷, 성능 트레이스 기록 및 분석을 지원하며 접근성·LCP 디버깅 스킬 포함. Node.js LTS와 Chrome 또는 Chrome for Testing 필요. Apache-2.0
+- **[obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills)** — Obsidian 공식 에이전트 스킬 모음. Obsidian Markdown·Bases·JSON Canvas 작성과 편집, CLI를 통한 보관함 관리, Defuddle을 통한 웹페이지 본문 추출을 지원. Claude Code·Codex·Cursor 등에서 사용 가능하며 CLI 작업에는 Obsidian CLI 필요. MIT
 
 <sub>[⬆ 목차로](#-목차)</sub>
 
