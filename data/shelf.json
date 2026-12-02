@@ -3399,6 +3399,20 @@
             "ffmpeg",
             "python"
           ]
+        },
+        {
+          "name": "ChromeDevTools/chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "desc": "코딩 에이전트가 실행 중인 Chrome을 제어하고 검사하는 공식 MCP 서버·CLI. 네트워크 요청과 콘솔 로그 확인, 스크린샷, 성능 트레이스 기록 및 분석을 지원하며 접근성·LCP 디버깅 스킬 포함. Node.js LTS와 Chrome 또는 Chrome for Testing 필요. Apache-2.0",
+          "tags": [
+            "agent",
+            "mcp",
+            "skill",
+            "browser",
+            "web",
+            "debugging",
+            "performance"
+          ]
         }
       ]
     },
