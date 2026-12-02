@@ -2845,6 +2845,18 @@
             "training",
             "python"
           ]
+        },
+        {
+          "name": "openvinotoolkit/openvino",
+          "url": "https://github.com/openvinotoolkit/openvino",
+          "desc": "Intel의 AI 모델 추론 최적화·배포 툴킷. PyTorch·TensorFlow·ONNX 등에서 가져온 모델을 변환하고 x86·Arm CPU, Intel 내장·외장 GPU와 NPU에서 실행. 컴퓨터 비전·음성 인식·생성 AI 모델 배포에 활용. Apache-2.0",
+          "tags": [
+            "inference",
+            "optimization",
+            "intel",
+            "computer-vision",
+            "onnx"
+          ]
         }
       ]
     },
