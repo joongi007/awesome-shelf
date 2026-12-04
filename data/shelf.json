@@ -2857,6 +2857,18 @@
             "computer-vision",
             "onnx"
           ]
+        },
+        {
+          "name": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui",
+          "desc": "LLM 응답을 표·차트·폼 같은 대화형 화면으로 보여주는 생성형 UI 프레임워크. 등록한 컴포넌트에서 모델용 프롬프트를 만들고 OpenUI Lang 응답을 받는 동안 화면을 점진적으로 렌더링. React·Vue·Svelte·Angular용 런타임과 React용 채팅 UI·컴포넌트 제공. MIT",
+          "tags": [
+            "generative-ui",
+            "ui",
+            "llm",
+            "react",
+            "web"
+          ]
         }
       ]
     },
