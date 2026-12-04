@@ -2,7 +2,7 @@
 
 > 나중에 꼭 다시 보고 싶은 유용한 개발 리소스, 트렌디한 리포지토리, 멋진 서비스 등을 모아둔 개인 컬렉션입니다.
 
-**🌐 [웹에서 보기](https://joongi007.github.io/awesome-shelf/)** &nbsp;·&nbsp; 📂 **435**개 항목 &nbsp;·&nbsp; 🗂️ **10**개 섹션
+**🌐 [웹에서 보기](https://joongi007.github.io/awesome-shelf/)** &nbsp;·&nbsp; 📂 **436**개 항목 &nbsp;·&nbsp; 🗂️ **10**개 섹션
 
 <sub>⚙️ 이 파일은 `data/shelf.json`에서 자동 생성됩니다 — 수정은 `data/shelf.json`을 고친 뒤 `py build.py` · 자세한 방법은 [편집 가이드](GUIDE.md)</sub>
 
@@ -14,7 +14,7 @@
 | [🛠️ 오픈소스 도구](#️-오픈소스-도구) | 87 |
 | [🤖 AI 서비스](#-ai-서비스) | 66 |
 | [🧠 AI 모델](#-ai-모델) | 89 |
-| [🛠️ AI 도구·개발](#️-ai-도구개발) | 45 |
+| [🛠️ AI 도구·개발](#️-ai-도구개발) | 46 |
 | [🤖 에이전트·스킬](#-에이전트스킬) | 54 |
 | [✏️ 프롬프트](#️-프롬프트) | 11 |
 | [🚨 보안](#-보안) | 16 |
@@ -369,6 +369,7 @@ _AI 앱, 모델 실행·학습·평가 도구, SDK·라이브러리와 데이터
 - **[shinyobjectz/raea](https://github.com/shinyobjectz/raea)** — React·TypeScript로 작성한 영상·모션 그래픽·3D·게임을 로컬 GPU에서 실행·렌더링하는 Rust·Bevy 기반 엔진. AI 에이전트 스킬과 프레임 캡처·품질 검사 제공. macOS·Linux·Windows 지원, Canary 단계. FSL-1.1-ALv2 소스 공개(경쟁 상용 제품·서비스 제한, 각 버전 공개 2년 후 Apache-2.0 적용 가능)
 - **[JohnYao93/flash-aloha](https://github.com/JohnYao93/flash-aloha)** — ARX L5·Trossen_L5 로봇팔의 단일팔·양팔 조작을 위한 데이터 수집·모방학습·배포 도구. 손으로 로봇팔을 움직여 시연을 기록하고 ACT·Flow 정책 학습, 로컬·원격 추론 및 OpenPI 서버 연동 지원. 실제 운용에는 로봇팔·카메라와 장비별 보정 필요. 코드 MIT, 데이터셋·학습 체크포인트는 저장소에 미포함
 - **[openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino)** — Intel의 AI 모델 추론 최적화·배포 툴킷. PyTorch·TensorFlow·ONNX 등에서 가져온 모델을 변환하고 x86·Arm CPU, Intel 내장·외장 GPU와 NPU에서 실행. 컴퓨터 비전·음성 인식·생성 AI 모델 배포에 활용. Apache-2.0
+- **[thesysdev/openui](https://github.com/thesysdev/openui)** — LLM 응답을 표·차트·폼 같은 대화형 화면으로 보여주는 생성형 UI 프레임워크. 등록한 컴포넌트에서 모델용 프롬프트를 만들고 OpenUI Lang 응답을 받는 동안 화면을 점진적으로 렌더링. React·Vue·Svelte·Angular용 런타임과 React용 채팅 UI·컴포넌트 제공. MIT
 
 <sub>[⬆ 목차로](#-목차)</sub>
 
