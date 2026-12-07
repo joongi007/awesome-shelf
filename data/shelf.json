@@ -1593,6 +1593,17 @@
             "api",
             "mcp"
           ]
+        },
+        {
+          "name": "Pillowfort",
+          "url": "https://labs.google/pillowfort",
+          "desc": "Gemini 4 기반 Google Labs의 실험용 2D·3D 게임 제작 서비스. 아이디어나 스케치로 게임을 만들고 브라우저에서 플레이하며 화면에 직접 수정 사항을 표시할 수 있음. 프로젝트 리믹스·공유·ZIP 내보내기 지원. 18세 이상 일부 국가부터 공개, 한국은 접근 대기 신청",
+          "tags": [
+            "google",
+            "game",
+            "3d",
+            "web"
+          ]
         }
       ]
     },
