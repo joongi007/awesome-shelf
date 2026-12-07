@@ -1604,6 +1604,17 @@
             "3d",
             "web"
           ]
+        },
+        {
+          "name": "MiniMax — M4",
+          "url": "https://www.minimax.io/blog/m4",
+          "desc": "코딩과 멀티모달 작업을 지원하는 MiniMax의 M4 모델 서비스. 총 2.74T·활성 66B MoE, 100만 토큰 컨텍스트. [MiniMax API](https://platform.minimax.io/docs/pricing/overview)와 [MiniMax Code](https://code.minimax.io)에서 제공하며 모델 가중치는 공개 예정",
+          "tags": [
+            "llm",
+            "coding",
+            "multimodal",
+            "api"
+          ]
         }
       ]
     },
