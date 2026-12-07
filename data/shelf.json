@@ -4076,6 +4076,18 @@
             "python",
             "tutorial"
           ]
+        },
+        {
+          "name": "Anthropic — Knowledge Wiki",
+          "url": "https://github.com/anthropics/claude-quickstarts/tree/main/managed-agents/knowledge-wiki",
+          "desc": "자주 묻는 질문에 답할 수 있도록 문서 모음을 출처가 달린 Markdown 위키로 정리하는 Anthropic 공식 튜토리얼. 문서 간 상충하는 내용도 기록하며 에이전트는 위키를 읽어 근거와 함께 답변. 예제 노트북과 스크립트는 MIT 공개. 실행에는 Python 3.11+와 Claude Managed Agents 베타가 필요하며 API 사용료 발생",
+          "tags": [
+            "agent",
+            "knowledge-base",
+            "markdown",
+            "tutorial",
+            "anthropic"
+          ]
         }
       ]
     },
