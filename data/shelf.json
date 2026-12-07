@@ -1911,13 +1911,15 @@
           ]
         },
         {
-          "name": "Seedance 2.0",
-          "url": "https://seed.bytedance.com/en/seedance2_0",
-          "desc": "바이트댄스(ByteDance)가 개발한 고품질 멀티모달 AI 비디오 생성 엔진",
+          "name": "Seedance",
+          "url": "https://seed.bytedance.com/en/seedance2_5",
+          "desc": "ByteDance의 영상·오디오 생성 모델군. Seedance 2.5는 최대 30초 영상과 오디오를 함께 생성하고 참조 영상 기반 편집을 지원하며 Dola·BytePlus Playground에서 제공. [Seedance Space](https://www.picoxr.com/cn/products/pico-space-pro)는 2.5 기반 180° 몰입형 영상 생성 모델로 PICO Space Pro에 연동. [Seedance 2.0](https://seed.bytedance.com/en/seedance2_0) 소개",
           "tags": [
             "video-gen",
             "bytedance",
-            "video"
+            "video",
+            "audio",
+            "vr"
           ]
         },
         {
