@@ -2486,6 +2486,17 @@
             "research",
             "open-weight"
           ]
+        },
+        {
+          "name": "Qwen/Qwen4-35B-A3B",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "desc": "Qwen의 멀티모달 언어 모델. 35B 중 토큰당 약 3B 파라미터를 활성화하는 MoE로 텍스트·이미지 입력을 처리하며, [Qwen4 공식 저장소](https://github.com/QwenLM/Qwen4)에 추론 환경별 사용 예제 제공. 가중치 Apache-2.0",
+          "tags": [
+            "llm",
+            "multimodal",
+            "moe",
+            "open-weight"
+          ]
         }
       ]
     },
