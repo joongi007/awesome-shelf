@@ -1729,10 +1729,13 @@
         },
         {
           "name": "MedGemma",
-          "url": "https://huggingface.co/collections/google/medgemma-release-680aade845f90bec6a3f60c4",
-          "desc": "구글 Deep Mind팀에서 개발한 오픈소스 건강 AI 모델",
+          "url": "https://huggingface.co/collections/google/medgemma-2",
+          "desc": "Google의 의료 텍스트·이미지 이해용 모델군. Gemma 4 기반 MedGemma 2는 E4B·26B MoE(활성 4B)와 모바일용 E4B 4비트 빌드를 제공. 가중치는 HAI-DEF 이용약관 동의 후 다운로드 가능. [이전 MedGemma 컬렉션](https://huggingface.co/collections/google/medgemma-release-680aade845f90bec6a3f60c4)",
           "tags": [
-            "google"
+            "google",
+            "medical",
+            "multimodal",
+            "open-weight"
           ]
         },
         {
