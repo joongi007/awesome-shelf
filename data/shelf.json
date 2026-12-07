@@ -2475,6 +2475,17 @@
             "multimodal",
             "open-weight"
           ]
+        },
+        {
+          "name": "google/cellgemma-e4b",
+          "url": "https://huggingface.co/google/cellgemma-e4b",
+          "desc": "Google DeepMind의 Gemma 4 E4B 기반 세포 반응 예측 모델. 사람 세포의 유전자 발현 변화를 예측하는 생명과학 연구용 모델로, 가중치를 Apache-2.0으로 공개",
+          "tags": [
+            "google",
+            "biology",
+            "research",
+            "open-weight"
+          ]
         }
       ]
     },
