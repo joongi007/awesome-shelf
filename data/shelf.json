@@ -236,6 +236,14 @@
             "mcp",
             "cli"
           ]
+        },
+        {
+          "name": "avelino/awesome-go",
+          "url": "https://github.com/avelino/awesome-go",
+          "desc": "Go 프레임워크·라이브러리·도구와 학습 자료를 분야별로 정리한 커뮤니티 목록. 웹·데이터베이스·테스트·CLI 등 목적별로 탐색 가능. 목록 저장소는 MIT",
+          "tags": [
+            "go"
+          ]
         }
       ]
     },
