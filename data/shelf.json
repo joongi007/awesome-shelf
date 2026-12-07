@@ -2497,6 +2497,18 @@
             "moe",
             "open-weight"
           ]
+        },
+        {
+          "name": "Amazon-FMR/Ergo",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo",
+          "desc": "Amazon의 코딩·에이전트 작업용 MoE 언어 모델. 총 1.1T·활성 55B, 100만 토큰 컨텍스트. MXFP4·MXFP8·BF16 가중치를 Amazon Ergo Open-Weights License로 공개. MXFP4 가중치만 약 626GB로 자체 실행에는 대규모 메모리가 필요하며 Amazon Bedrock에서도 제공",
+          "tags": [
+            "llm",
+            "coding",
+            "moe",
+            "open-weight",
+            "aws"
+          ]
         }
       ]
     },
