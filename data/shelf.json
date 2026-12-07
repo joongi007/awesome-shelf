@@ -2449,6 +2449,18 @@
             "coding",
             "open-weight"
           ]
+        },
+        {
+          "name": "baidu/Unlimited-SVG",
+          "url": "https://github.com/baidu/Unlimited-SVG",
+          "desc": "Baidu ERNIE 팀의 이미지 벡터화 모델. 이미지 속 도형·텍스트·배치를 편집 가능한 SVG로 재구성. DeepSeek-OCR 기반 MoE로 토큰당 약 0.5B 파라미터를 활성화하며 2048×2048 입력과 Transformers·vLLM 추론 지원. 추론 코드와 [모델 가중치](https://huggingface.co/baidu/Unlimited-SVG)를 MIT로 공개",
+          "tags": [
+            "svg",
+            "design",
+            "computer-vision",
+            "multimodal",
+            "open-weight"
+          ]
         }
       ]
     },
