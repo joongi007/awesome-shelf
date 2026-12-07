@@ -3839,6 +3839,17 @@
             "skill",
             "mcp"
           ]
+        },
+        {
+          "name": "BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "desc": "AI 에이전트로 레드팀 침투 테스트를 자동화하는 프로젝트. Apache-2.0 라이선스",
+          "tags": [
+            [
+              "security", 
+              "agent"
+            ]
+          ]
         }
       ]
     },
