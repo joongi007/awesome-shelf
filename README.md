@@ -2,7 +2,7 @@
 
 > 나중에 꼭 다시 보고 싶은 유용한 개발 리소스, 트렌디한 리포지토리, 멋진 서비스 등을 모아둔 개인 컬렉션입니다.
 
-**🌐 [웹에서 보기](https://joongi007.github.io/awesome-shelf/)** &nbsp;·&nbsp; 📂 **436**개 항목 &nbsp;·&nbsp; 🗂️ **10**개 섹션
+**🌐 [웹에서 보기](https://joongi007.github.io/awesome-shelf/)** &nbsp;·&nbsp; 📂 **448**개 항목 &nbsp;·&nbsp; 🗂️ **10**개 섹션
 
 <sub>⚙️ 이 파일은 `data/shelf.json`에서 자동 생성됩니다 — 수정은 `data/shelf.json`을 고친 뒤 `py build.py` · 자세한 방법은 [편집 가이드](GUIDE.md)</sub>
 
@@ -10,15 +10,15 @@
 
 | 섹션 | 개수 |
 | :--- | ---: |
-| [📦 Awesome 리스트](#-awesome-리스트) | 26 |
+| [📦 Awesome 리스트](#-awesome-리스트) | 28 |
 | [🛠️ 오픈소스 도구](#️-오픈소스-도구) | 87 |
-| [🤖 AI 서비스](#-ai-서비스) | 66 |
-| [🧠 AI 모델](#-ai-모델) | 89 |
+| [🤖 AI 서비스](#-ai-서비스) | 70 |
+| [🧠 AI 모델](#-ai-모델) | 93 |
 | [🛠️ AI 도구·개발](#️-ai-도구개발) | 46 |
 | [🤖 에이전트·스킬](#-에이전트스킬) | 54 |
 | [✏️ 프롬프트](#️-프롬프트) | 11 |
-| [🚨 보안](#-보안) | 16 |
-| [📖 기사·자료](#-기사자료) | 35 |
+| [🚨 보안](#-보안) | 17 |
+| [📖 기사·자료](#-기사자료) | 36 |
 | [🧩 기타](#-기타) | 6 |
 | [🗄️ 보관함](#️-보관함) | 2 |
 
@@ -54,6 +54,8 @@ _다양한 Awesome 리스트 저장소 모음_
 - **[cobanov/awesome-fly](https://github.com/cobanov/awesome-fly)** — 초파리(Drosophila) 커넥톰을 다루는 계산신경과학 프로젝트 엄선 목록. FlyWire·MaleCNS 데이터 기반 뇌 시뮬레이션·임베디드 AI 실험·분석 도구·논문·데이터셋 모음
 - **[ashishpatel26/500-AI-Agents-Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects)** — 다양한 산업 분야의 AI 에이전트 사용 사례를 선별한 컬렉션
 - **[DesignBookmark](https://designbookmark.com/)** — 디자인 도구·UI 리소스·아이콘·폰트·목업 등을 분야별로 모은 디렉터리. [Design](https://designbookmark.com/design)에서 자료 탐색, [Motion](https://designbookmark.com/motion)에서 UI 애니메이션 실시간 예제와 코드 복사·Claude/Codex 전달 기능 제공. 무료·유료 자료 혼재, 외부 자료는 각 제공처 라이선스 확인 필요. 자체 Motion 예제의 명시적 상업 이용·재배포 라이선스는 미확인
+- **[ibelick/ui-skills](https://github.com/ibelick/ui-skills)** — 여러 제작자의 UI 설계·구현 스킬을 모은 카탈로그. 접근성·모션·디자인 시스템 등 분야별로 찾아볼 수 있고 CLI·MCP로 스킬 목록과 내용을 조회. [Playbook](https://www.ui-skills.com/playbook)에서 UI 패턴의 인터랙티브 예제 제공. 카탈로그 저장소는 MIT
+- **[avelino/awesome-go](https://github.com/avelino/awesome-go)** — Go 프레임워크·라이브러리·도구와 학습 자료를 분야별로 정리한 커뮤니티 목록. 웹·데이터베이스·테스트·CLI 등 목적별로 탐색 가능. 목록 저장소는 MIT
 
 <sub>[⬆ 목차로](#-목차)</sub>
 
@@ -175,7 +177,7 @@ _웹에서 바로 이용하는 AI 서비스와 호스팅 플랫폼_
 - **[SUNO](https://suno.com)** — 간단한 프롬프트 입력만으로 음악을 만들 수 있는 음악 작곡 · 생성 인공지능
 - **[SUNO Studio](https://suno.com/studio-welcome)** — SUNO AI와 DAW 기능을 결합한 음악 제작 도구. 트랙별 생성·편집 지원
 - **[Midjourney](https://www.midjourney.com)** — 텍스트로 된 설명문 또는 설명구로부터 이미지를 생성하는 인공지능 프로그램
-- **[FLUX.1 Kontext](https://bfl.ai/models/flux-kontext)** — 이미지 생성·편집 도구
+- **[Black Forest Labs — FLUX Image](https://bfl.ai/models/)** — Black Forest Labs의 이미지 생성·편집 서비스. [FLUX 3.1 Image](https://bfl.ai/blog/flux-3-1)는 여러 참조 이미지와 마스크 기반 부분 편집을 지원하며 Image Studio·BFL API에서 제공. 이전 [FLUX.1 Kontext](https://bfl.ai/models/flux-kontext) 소개 포함
 - **[Jules](https://jules.google/)** — 구글에서 제작한 버그를 수정하고, 문서를 추가하고, 새로운 기능을 빌드하는 데 도움이 되는 실험적인 코딩 에이전트
 - **[gamma.app](https://gamma.app)** — 프레젠테이션, 웹사이트, 소셜 미디어 게시물 등을 손쉽게 만들도록 돕는 AI 디자인 파트너
 - **[Cursor](https://www.cursor.com/)** — VS Code 기반의 AI 기술을 활용한 새로운 통합 개발 환경
@@ -215,12 +217,16 @@ _웹에서 바로 이용하는 AI 서비스와 호스팅 플랫폼_
 - **[ChatMotif](https://chat.motiftech.io/)** — 한국 소버린 AI 기업 Motif Technologies가 자체 LLM(Motif 시리즈)으로 제공하는 대화형 AI 서비스. 추론·요약·번역·코드 생성과 텍스트 기반 이미지 생성 지원
 - **[Lyria](https://deepmind.google/models/lyria/)** — 구글 딥마인드의 음악 생성 모델. 프롬프트로 템포·장르·보컬·악기를 지정해 최대 3분 트랙을 생성하고 이미지→음악도 지원. Flow Music 웹앱·AI Studio API·실시간판(Lyria RealTime) 등으로 제공
 - **[Microsoft AI Models](https://microsoft.ai/models/)** — Microsoft MAI 모델군의 공식 소개·체험 허브. Thinking·Code·Cyber와 이미지 생성·편집 Image 2.7/Flash, 음성 인식 Transcribe·합성 Voice·음성 대화 Realtime 및 맞춤 모델 안내. 모델별 제공 경로·접근 조건이 다르며 MAI Labs 체험은 Microsoft 로그인·18세 이상·개인 비상업 용도 조건 적용
-- **[Fish Audio](https://fish.audio/)** — 감정·말투를 조절하는 다국어 TTS·음성 복제 서비스. 한국어 음성 합성·음성 라이브러리·스트리밍·STT API 제공. Live 3는 말하면서 듣고 맞장구·끼어들기를 처리하는 전이중 음성 대화 모델로, Fish Agent 플랫폼·API와 기업용 온프레미스로 제공. Live 3는 현재 영어 지원, 공개 가중치 미확인
+- **[Fish Audio](https://fish.audio/)** — 감정·말투를 조절하는 다국어 음성 합성·복제 서비스. [S3 Pro](https://fish.audio/blog/fish-audio-s3-pro/)는 전화·음성 에이전트용 스트리밍 TTS, [Transcribe Stream 2](https://fish.audio/blog/fish-audio-transcribe-2/)는 실시간 화자 분리를 지원하는 STT API. Live 3는 말하면서 듣고 끼어들기를 처리하는 전이중 음성 대화 모델로 Fish Agent 플랫폼·API와 기업용 온프레미스에서 제공
 - **[Google Playground](https://labs.google/playground)** — 텍스트 프롬프트와 채팅으로 코딩 없이 맞춤 게임을 만들고 플레이·공유하는 Google Labs의 실험적 AI 게임 제작 플랫폼. 퀴즈·타워 디펜스·레이싱 등 장르 선택 또는 처음부터 제작, 다른 사용자의 게임 탐색 지원
 - **[ACE Music](https://acemusic.ai/)** — 텍스트 설명·가사로 노래를 생성하는 ACE Music v1 기반 웹 음악 제작 서비스. MIDI 변환·보컬 및 악기별 음원 분리 도구 제공. v1 가중치는 미공개이며 별도 v1 Flash는 공개 예정. v1 생성곡의 다운로드·상업 이용은 요금제 조건 적용
 - **[AlphaGenome 2](https://deepmind.google/science/alphagenome/)** — DNA 서열과 조직·세포 유형·상태를 조건으로 유전자 조절 및 변이 영향을 예측하는 Google DeepMind의 연구용 API 서비스. 사용자 단일세포 RNA-seq 데이터로 새로운 조건을 분석. 비상업 연구용 API·상업 연구용 Google Cloud 비공개 프리뷰 제공, 2세대 공개 가중치 미확인. 임상·진단용 아님
 - **[Left to Solve](https://lefttosolve.com/)** — AI 에이전트가 수학 미해결 문제와 기존 정리의 형식화 과제를 탐색하고 Lean 4 증명을 제출하는 협업 연구 플랫폼. 문제 검색·진행 현황·증명 검증 기록을 제공하며 사용자 환경의 에이전트로 참여. Lean 검증 대상은 형식화된 명제이며 원래 문제와의 일치·결과의 신규성은 별도 검토 필요. [공개 소스](https://github.com/lefttosolve2/open-math-agents)의 코드·Lean 파일은 Apache-2.0, 외부 문제 텍스트는 출처별 CC BY-SA 등 적용
 - **[Sand.ai — MAGI-2](https://sand.ai/)** — MAGI-2 기반 영상·오디오 생성 서비스. 최대 30초·1080p·25fps 출력, 이미지·영상·오디오 참조 입력, 타임라인 제어와 영상 편집 지원. 공식 API 플랫폼과 파트너 VidMuse에서 이용. 480B MAGI-2는 오픈소스 공개 예정으로 안내되며 현재 공개 가중치 확인 불가. 별도 114B [MAGI-2 Preview](https://github.com/SandAI-org/MAGI-2-preview)는 추론 코드·가중치 공개 버전으로 최신 모델과 구분 필요
+- **[Juice — Juice-1](https://tryjuice.ai/)** — 디자인 판단에 특화된 Juice-1 기반 웹 디자인 생성 서비스. 텍스트 요청과 참조 이미지를 바탕으로 랜딩 페이지·앱 화면 등을 이미지가 포함된 HTML로 생성. 로그인 후 웹에서 체험할 수 있고 [API·MCP](https://tryjuice.ai/platform)로 Codex·Claude Code 등과 연동 가능. 크레딧 기반, 공개 가중치 배포는 미확인
+- **[Pillowfort](https://labs.google/pillowfort)** — Gemini 4 기반 Google Labs의 실험용 2D·3D 게임 제작 서비스. 아이디어나 스케치로 게임을 만들고 브라우저에서 플레이하며 화면에 직접 수정 사항을 표시할 수 있음. 프로젝트 리믹스·공유·ZIP 내보내기 지원. 18세 이상 일부 국가부터 공개, 한국은 접근 대기 신청
+- **[MiniMax — M4](https://www.minimax.io/blog/m4)** — 코딩과 멀티모달 작업을 지원하는 MiniMax의 M4 모델 서비스. 총 2.74T·활성 66B MoE, 100만 토큰 컨텍스트. [MiniMax API](https://platform.minimax.io/docs/pricing/overview)와 [MiniMax Code](https://code.minimax.io)에서 제공하며 모델 가중치는 공개 예정
+- **[ByteDance Seed — 음성·오디오](https://seed.bytedance.com/en/seedaudio1_5)** — ByteDance의 음성·오디오 생성 API. Seed Audio 1.5는 영상에 맞춰 대사·효과음·환경음을 생성하고 트랙별로 출력하며 BytePlus ModelArk에서 제공. [Seed TTS 3.0](https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3)은 스트리밍 음성 합성용 API로 별도 제공
 
 <sub>[⬆ 목차로](#-목차)</sub>
 
@@ -241,7 +247,7 @@ _언어·이미지·음성·영상·멀티모달 모델과 연구 구현. 공개
 - **[CN-makers/LongAnimation](https://github.com/CN-makers/LongAnimation)** — 단기 컬러화 방식의 한계였던 장기 색상 일관성을 유지하며 긴 애니메이션을 생성하는 기술
 - **[microsoft/MoGe](https://github.com/microsoft/MoGe)** — 다양한 이미지에서 단안 기하 정보를 추정하는 모델
 - **[FunAudioLLM/ThinkSound](https://github.com/FunAudioLLM/ThinkSound)** — 비디오, 텍스트, 오디오 등 다양한 소스에서 오디오를 생성하고 편집하는 통합 프레임워크
-- **[MedGemma](https://huggingface.co/collections/google/medgemma-release-680aade845f90bec6a3f60c4)** — 구글 Deep Mind팀에서 개발한 오픈소스 건강 AI 모델
+- **[MedGemma](https://huggingface.co/collections/google/medgemma-2)** — Google의 의료 텍스트·이미지 이해용 모델군. Gemma 4 기반 MedGemma 2는 E4B·26B MoE(활성 4B)와 모바일용 E4B 4비트 빌드를 제공. 가중치는 HAI-DEF 이용약관 동의 후 다운로드 가능. [이전 MedGemma 컬렉션](https://huggingface.co/collections/google/medgemma-release-680aade845f90bec6a3f60c4)
 - **[boson-ai/higgs-audio](https://github.com/boson-ai/higgs-audio)** — Boson AI의 텍스트-오디오 파운데이션 모델
 - **[Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2)** — 개방형 및 고급 대규모 비디오 생성 모델
 - **[openai/gpt-oss](https://github.com/openai/gpt-oss)** — 강력한 추론, 에이전트 작업 및 다양한 개발자 사용 사례를 위해 설계된 OpenAI의 오픈 가중치 모델
@@ -260,7 +266,7 @@ _언어·이미지·음성·영상·멀티모달 모델과 연구 구현. 공개
 - **[kyutai-labs/pocket-tts](https://github.com/kyutai-labs/pocket-tts)** — CPU에서 효율적으로 실행되도록 설계된 경량 텍스트 음성 변환(TTS) 애플리케이션
 - **[ekwek1/soprano](https://github.com/ekwek1/soprano)** — 빠르고 자연스러운 텍스트 음성 변환(TTS) 모델
 - **[HeartMuLa/heartlib](https://github.com/HeartMuLa/heartlib)** — 가사와 태그를 기반으로 음악을 생성하는 음악 언어 모델
-- **[Seedance 2.0](https://seed.bytedance.com/en/seedance2_0)** — 바이트댄스(ByteDance)가 개발한 고품질 멀티모달 AI 비디오 생성 엔진
+- **[Seedance](https://seed.bytedance.com/en/seedance2_5)** — ByteDance의 영상·오디오 생성 모델군. Seedance 2.5는 최대 30초 영상과 오디오를 함께 생성하고 참조 영상 기반 편집을 지원하며 Dola·BytePlus Playground에서 제공. [Seedance Space](https://www.picoxr.com/cn/products/pico-space-pro)는 2.5 기반 180° 몰입형 영상 생성 모델로 PICO Space Pro에 연동. [Seedance 2.0](https://seed.bytedance.com/en/seedance2_0) 소개
 - **[moonshine-ai/moonshine](https://github.com/moonshine-ai/moonshine)** — 엣지 디바이스용 빠르고 정확한 자동 음성 인식
 - **[datalab-to/chandra](https://github.com/datalab-to/chandra)** — 복잡한 표, 양식, 손글씨를 완전한 레이아웃으로 처리하는 OCR 모델
 - **[GAIR-NLP/daVinci-MagiHuman](https://github.com/GAIR-NLP/daVinci-MagiHuman)** — 빠른 오디오-비디오 생성 기초 모델을 위한 단일 스트림 아키텍처 모델
@@ -313,10 +319,14 @@ _언어·이미지·음성·영상·멀티모달 모델과 연구 구현. 공개
 - **[kopperx/RelayVSR](https://github.com/kopperx/RelayVSR)** — 대형 Wan 모델의 참조 프레임과 소형 조건부 디코더를 결합한 스트리밍 영상 4배 초해상도 모델의 공식 구현. 추론 코드·체크포인트 공개, Linux·NVIDIA GPU 필요. 입력 FPS 유지, 오디오는 출력에 복사하지 않음. 코드 Apache-2.0
 - **[Gemini Robotics](https://deepmind.google/models/gemini-robotics/)** — Google DeepMind의 로봇 인지·추론·행동 모델군. 시각·언어 입력을 동작으로 변환하는 Robotics 2.5, 공간 이해·다단계 계획용 ER 2, 로봇 하드웨어에서 실행하는 On-Device 2로 구성. ER 2는 AI Studio 체험 제공, VLA·On-Device는 조기 접근 신청 방식이며 공개 가중치 배포 안내 없음
 - **[adventists-ai/sophon-realtime](https://github.com/adventists-ai/sophon-realtime)** — 말하면서 듣고 끼어들기·발화 종료·말투를 판단하는 전이중 음성 대화 모델군. 32B·4B 기반 Tag·Flash·E2E 변형, Tag·Flash의 제로샷 음성 복제와 OpenAI Realtime 호환 API 제공. vLLM-Omni·Mac MLX 실행 지원, 4B Flash는 24GB GPU 기준. 한국어는 지원 예정, 코드·가중치 Apache-2.0 공개
-- **[higurashi-ai/Haru](https://github.com/higurashi-ai/Haru)** — 한국어 포함 9개 언어를 지원하며 동시에 듣고 말하는 전이중 음성 대화 모델 Haru-4B의 공식 구현. 캐릭터 카드·참조 음성으로 성격과 목소리를 설정하고 PyTorch 웹 데모·Mac MLX 앱·vLLM-Omni 제공. NVIDIA GPU 약 12GB 메모리 기준, 사실 정확도·지시 수행에 한계가 있는 연구용 사전학습 베이스 모델. 코드·가중치 Apache-2.0
+- **[higurashi-ai/Haru](https://github.com/higurashi-ai/Haru)** — 한국어 포함 다국어 전이중 음성 대화 모델의 공식 구현. Haru-4B는 캐릭터 카드·참조 음성으로 성격과 목소리를 설정하고 웹 데모·Mac MLX 앱·vLLM-Omni를 지원. 연구용 [Haru-122B-A10B-Preview](https://huggingface.co/higurashi-ai/Haru-122B-A10B-Preview)는 총 122B·활성 10B MoE로 BF16 약 247GB, NVFP4·GGUF도 제공. 모델 가중치 Apache-2.0, 122B에 포함된 VibeVoice 오디오 코덱 가중치는 MIT
 - **[Zyphra/ZONOS3-Mini](https://github.com/Zyphra/ZONOS3-Mini)** — 한국어 포함 43개 언어를 지원하는 Zyphra의 경량 음성 합성 모델(백본 총 800M·활성 약 100M). 제로샷 음성 복제·목소리 설계·단어 단위 감정과 속도 제어, 44.1kHz 스트리밍 출력 지원. CUDA·MLX·C++/ggml·브라우저 WebGPU 런타임과 Voice Studio 제공. 코드 MIT, 가중치 Apache-2.0
 - **[MiniMax-AI/MiniMax-H3-Image](https://github.com/MiniMax-AI/MiniMax-H3-Image)** — 텍스트 기반 이미지 생성·다중 이미지 편집을 통합한 MiniMax H3 계열 모델. 6스텝으로 약 16MP 이미지 생성·최대 16장 참조 이미지 지원, ComfyUI·Diffusers 등 연동. H3 텍스트 인코더 별도 필요. Community 라이선스 오픈웨이트이나 한국·미국·EU·영국은 허용 지역 제외로 별도 허가 필요, 제3자 호스팅 제공 또는 연환산 매출 100만 달러 초과 시 사전 서면 승인 필요
 - **[thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini)** — Thinking Machines Lab의 텍스트·이미지 입력 및 텍스트 출력 멀티모달 MoE 모델. 총 26.4B·활성 3.4B이며 중간 계층을 3회 반복해 토큰당 유효 활성 규모는 5.4B, 최대 100만 토큰 컨텍스트 지원. NVFP4·MXFP8 혼합 체크포인트 약 20GB, Apple Silicon 메모리 32GB 이상 지원·기타 GPU VRAM 32GB 이상 권장. 코딩·도구 호출·시각 이해용 Apache-2.0 오픈웨이트, 비영어 품질·반복 추론·로컬 런타임별 속도 차이 주의
+- **[baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG)** — Baidu ERNIE 팀의 이미지 벡터화 모델. 이미지 속 도형·텍스트·배치를 편집 가능한 SVG로 재구성. DeepSeek-OCR 기반 MoE로 토큰당 약 0.5B 파라미터를 활성화하며 2048×2048 입력과 Transformers·vLLM 추론 지원. 추론 코드와 [모델 가중치](https://huggingface.co/baidu/Unlimited-SVG)를 MIT로 공개
+- **[google/cellgemma-e4b](https://huggingface.co/google/cellgemma-e4b)** — Google DeepMind의 Gemma 4 E4B 기반 세포 반응 예측 모델. 사람 세포의 유전자 발현 변화를 예측하는 생명과학 연구용 모델로, 가중치를 Apache-2.0으로 공개
+- **[Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** — Qwen의 멀티모달 언어 모델. 35B 중 토큰당 약 3B 파라미터를 활성화하는 MoE로 텍스트·이미지 입력을 처리하며, [Qwen4 공식 저장소](https://github.com/QwenLM/Qwen4)에 추론 환경별 사용 예제 제공. 가중치 Apache-2.0
+- **[Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo)** — Amazon의 코딩·에이전트 작업용 MoE 언어 모델. 총 1.1T·활성 55B, 100만 토큰 컨텍스트. MXFP4·MXFP8·BF16 가중치를 Amazon Ergo Open-Weights License로 공개. MXFP4 가중치만 약 626GB로 자체 실행에는 대규모 메모리가 필요하며 Amazon Bedrock에서도 제공
 
 <sub>[⬆ 목차로](#-목차)</sub>
 
@@ -472,6 +482,7 @@ _보안과 관련된 오픈소스 모음_
 - **[trustedsec/social-engineer-toolkit](https://github.com/trustedsec/social-engineer-toolkit)** — SNS를 위해 설계된 오픈소스 침투 테스트 프레임워크
 - **[jiwoochris/artex-global](https://github.com/jiwoochris/artex-global)** — LLM 다중 에이전트 기반 자율 침투 테스트 프레임워크 ARTEX의 다국어 파생판. Go·Next.js 기반으로 UI·보고서·요약·대화의 한국어 등 5개 언어 전환과 방어·탐지 가이드 제공. 허가된 환경의 방어·탐지 연구용, AGPL-3.0 라이선스
 - **[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)** — 허가된 웹·API 버그바운티와 외부 침투 테스트를 위한 Claude Code 스킬 모음. 공개 취약점 보고서 기반 탐색 패턴, 결과 검증·증거 정리·보고서 작성, Burp MCP 연동 및 작업 관리 CLI 제공. 스킬은 Codex 등에서도 활용 가능하나 슬래시 명령·/hunt 엔진은 Claude Code 전용. 코드 MIT, 스킬·문서 콘텐츠 CC BY 4.0
+- **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** — AI 에이전트로 레드팀 침투 테스트를 자동화하는 프로젝트. Apache-2.0 라이선스
 
 <sub>[⬆ 목차로](#-목차)</sub>
 
@@ -514,6 +525,7 @@ _읽어볼만한 글과 자료_
 - **[LuckyOne7777/ChatGPT-Micro-Cap-Experiment](https://github.com/LuckyOne7777/ChatGPT-Micro-Cap-Experiment)** — ChatGPT가 실제 현금 소형주 포트폴리오를 관리하는 블로그 실험
 - **[AtsushiSakai/PythonRobotics](https://github.com/AtsushiSakai/PythonRobotics)** — 로봇 공학 알고리즘에 대한 Python 샘플 코드 및 교과서
 - **[SpriteCook — Sprite stacking for fake 3D pixel art](https://www.spritecook.ai/blog/sprite-stacking-pixel-art)** — Kimo가 소개한 스프라이트 스태킹 튜토리얼. 평면 픽셀아트 단면을 높이별로 쌓고 함께 회전해 입체감을 만드는 원리, 4면도에서 단면을 추출하는 Python 코드와 Godot 구현·렌더링 주의점 설명. [무료 브라우저 생성기](https://www.spritecook.ai/sprite-stack-generator)에서 이미지 업로드·가입 없이 로컬 처리하고 단면 시트 또는 8·16·32방향 시트로 내보내기 가능
+- **[Anthropic — Knowledge Wiki](https://github.com/anthropics/claude-quickstarts/tree/main/managed-agents/knowledge-wiki)** — 자주 묻는 질문에 답할 수 있도록 문서 모음을 출처가 달린 Markdown 위키로 정리하는 Anthropic 공식 튜토리얼. 문서 간 상충하는 내용도 기록하며 에이전트는 위키를 읽어 근거와 함께 답변. 예제 노트북과 스크립트는 MIT 공개. 실행에는 Python 3.11+와 Claude Managed Agents 베타가 필요하며 API 사용료 발생
 
 <sub>[⬆ 목차로](#-목차)</sub>
 
