@@ -1615,6 +1615,17 @@
             "multimodal",
             "api"
           ]
+        },
+        {
+          "name": "ByteDance Seed — 음성·오디오",
+          "url": "https://seed.bytedance.com/en/seedaudio1_5",
+          "desc": "ByteDance의 음성·오디오 생성 API. Seed Audio 1.5는 영상에 맞춰 대사·효과음·환경음을 생성하고 트랙별로 출력하며 BytePlus ModelArk에서 제공. [Seed TTS 3.0](https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3)은 스트리밍 음성 합성용 API로 별도 제공",
+          "tags": [
+            "bytedance",
+            "tts",
+            "audio",
+            "api"
+          ]
         }
       ]
     },
