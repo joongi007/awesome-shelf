@@ -224,6 +224,18 @@
             "animation",
             "web"
           ]
+        },
+        {
+          "name": "ibelick/ui-skills",
+          "url": "https://github.com/ibelick/ui-skills",
+          "desc": "여러 제작자의 UI 설계·구현 스킬을 모은 카탈로그. 접근성·모션·디자인 시스템 등 분야별로 찾아볼 수 있고 CLI·MCP로 스킬 목록과 내용을 조회. [Playbook](https://www.ui-skills.com/playbook)에서 UI 패턴의 인터랙티브 예제 제공. 카탈로그 저장소는 MIT",
+          "tags": [
+            "design",
+            "ui",
+            "skill",
+            "mcp",
+            "cli"
+          ]
         }
       ]
     },
